@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotton & Co - Masculino</title>
+    <link rel="stylesheet" href="/CottonCo/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOPO -->
+    <header class="top-bar">
+        <div class="top-left">
+            <i class="fa-solid fa-truck"></i>
+            <span>Frete grátis acima de R$199</span>
+        </div>
+
+        <div class="top-center">
+            10% OFF na primeira compra com o cupom: <strong>PRIMEIRA10</strong>
+        </div>
+
+        <div class="top-right">
+            <a href="#">Ajuda</a>
+            <a href="#">Meus pedidos</a>
+            <a href="#">Encontre uma loja</a>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h1 class="logo">COTTON & CO.</h1>
+
+        <div class="search-box">
+            <input type="text" placeholder="O que você procura hoje?">
+            <button>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="nav-icons">
+            <div>
+                <i class="fa-regular fa-heart"></i>
+                <span>Favoritos</span>
+            </div>
+
+            <div>
+                <i class="fa-regular fa-user"></i>
+                <span>Entrar</span>
+            </div>
+
+            <div class="cart-icon">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- MENU -->
+    <div class="menu-categories">
+        <a href="#">Feminino</a>
+        <a href="#" class="active">Masculino</a>
+        <a href="#">Infantil</a>
+        <a href="#">Marcas</a>
+        <a href="#">Promoções</a>
+        <a href="#">Ofertas</a>
+    </div>
+
+     <!-- BANNER -->
+    <section class="banner">
+        <div class="banner-text">
+            <h2>MODA MASCULINA</h2>
+            <p>As últimas tendências para o seu estilo</p>
+        </div>
+    </section>
+
+    <!-- CONTEÚDO -->
+        <aside class="sidebar">
+            <div class="filter-header">
+                <h3>FILTRAR POR</h3>
+                <button id="clearFilters">Limpar filtros</button>
+            </div>
+
+            <div class="filter-group">
+                <h4>Categoria</h4>
+
+                <label><input type="checkbox"> Camisetas</label>
+                <label><input type="checkbox"> Camisas</label>
+                <label><input type="checkbox"> Calças</label>
+                <label><input type="checkbox"> Bermudas</label>
+                <label><input type="checkbox"> Jaquetas</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Tamanho</h4>
+
+                <div class="sizes">
+                    <button>P</button>
+                    <button>M</button>
+                    <button>G</button>
+                    <button>GG</button>
+                    <button>XG</button>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h4>Cor</h4>
+
+                <div class="colors">
+                    <span class="color black"></span>
+                    <span class="color white"></span>
+                    <span class="color beige"></span>
+                    <span class="color orange"></span>
+                    <span class="color green"></span>
+                    <span class="color blue"></span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- PRODUTOS -->
+        <section class="products-section">
+
+            <div class="products-header">
+                <h2>Masculino</h2>
+
+                <div class="products-actions">
+                    <select>
+                        <option>Mais vendidos</option>
+                        <option>Menor preço</option>
+                        <option>Maior preço</option>
+                    </select>
+
+                    <span>12 produtos encontrados</span>
+                </div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- BENEFÍCIOS -->
+    <section class="benefits">
+
+        <div class="benefit-card">
+            <i class="fa-solid fa-truck"></i>
+            <div>
+                <h4>FRETE GRÁTIS</h4>
+                <p>Acima de R$199</p>
+            </div>
+        </div>
+
+        <div class="benefit-card">
+            <i class="fa-solid fa-rotate"></i>
+            <div>
+                <h4>TROCA FÁCIL</h4>
+                <p>Até 30 dias para trocar</p>
+            </div>
+        </div>
+
+        <div class="benefit-card">
+            <i class="fa-solid fa-shield"></i>
+            <div>
+                <h4>COMPRA SEGURA</h4>
+                <p>Seus dados protegidos</p>
+            </div>
+        </div>
+
+        <div class="benefit-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <div>
+                <h4>ATENDIMENTO</h4>
+                <p>Via WhatsApp</p>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="/CottonCo/style.css"></script>
+</body>
+</html>
